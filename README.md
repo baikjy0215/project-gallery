@@ -1,5 +1,7 @@
 # Project gallery
 
+[Open the gallery](https://baikjy0215.github.io/project-gallery/) · [Build and test runs](https://github.com/baikjy0215/project-gallery/actions/workflows/gallery.yml)
+
 Try short, interactive previews of **Also Keen** and **Split Review**, then open either live demo to explore the full app.
 
 The gallery uses synthetic examples. It has no sign-in, analytics, backend or external asset requests.
@@ -21,6 +23,10 @@ npm run preview
 ```
 
 Vite writes static files to `dist/`. Relative asset URLs support a repository subpath on GitHub Pages. Serve the build over HTTP. Opening index.html directly from disk won't load its modules.
+
+## Publishing
+
+[The gallery workflow](.github/workflows/gallery.yml) builds and tests pull requests without deploying them. On `main`, it uploads only the tested `dist/` directory and deploys that artifact to GitHub Pages. Only the deployment job has permission to publish. The repository uses GitHub Actions as its Pages source.
 
 ## Add a project
 
