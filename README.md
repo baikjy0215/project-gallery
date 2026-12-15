@@ -35,6 +35,10 @@ Add one object to the array in [src/projects.ts](src/projects.ts). Use a unique 
 
 ## Check a change
 
+Run `npm run build` followed by `npm test` with Google Chrome installed. Playwright serves the production build under `/project-gallery/` and exercises the keyboard flow, motion controls and mobile fallback. GitHub Actions runs the same checks on pull requests and pushes to `main`.
+
+For a visual review, use the following checks.
+
 1. Try the gallery at 320, 390, 768, 1024 and 1440 CSS pixels. Check the demo links and the list layout.
 2. Use Tab and Enter to accept the invitation, read the sample chat, inspect the flagged service and reset each preview. Open and close the build notes.
 3. Pause and resume the scenes. Check the stills with reduced motion enabled and WebGL disabled.
